@@ -1,0 +1,6 @@
+{
+  "name": "Aksara",
+  "description": "Studio seni ASCII interaktif untuk menerjemahkan gambar maupun ide liar menjadi komposisi karakter tipografi yang dapat diolah dan diunduh sebagai teks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
